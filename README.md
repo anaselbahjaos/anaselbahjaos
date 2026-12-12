@@ -56,11 +56,11 @@
 
 | Project | Domain & Core Features | Tech Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| **Nexawatt Engineering** | B2B Solar Energy & Industrial Electrical Engineering platform with interactive 5-year ROI Simulator | `HTML5` `CSS3` `JavaScript` `Chart.js` | [Live Site ↗](#) |
-| **Soussara® Store** | Moroccan Luxury Botanical Skincare E-Commerce, bilingual (FR/AR RTL), dynamic cart & COD checkout | `JavaScript` `Bilingual RTL` `LocalStorage` | [Live Site ↗](#) |
-| **KALISÉA® Dental Atelier** | Serene Boutique Dental Studio with interactive 3-step smart booking & double-booking prevention | `HTML5` `CSS3` `Vanilla JS` `Booking UI` | [Live Site ↗](#) |
-| **KAPTIA® Billing Studio** | Smart Moroccan invoice & quote generator (ICE, VAT, automated numbers-to-words & AI writer) | `JavaScript` `html2pdf.js` `Chart.js` | [Live Site ↗](#) |
-| **KENZDRIVE® Mobility** | Executive Car Rental Portal with automatic daily-rate discount engine & interactive Leaflet Morocco map | `Vanilla JS` `Leaflet Map` `GSAP` | [Live Site ↗](#) |
+| **Nexawatt Engineering** | B2B Solar Energy & Industrial Electrical Engineering platform with interactive 5-year ROI Simulator | `HTML5` `CSS3` `JavaScript` `Chart.js` | [Live Site ↗](https://nexawatt-engineering.vercel.app/) |
+| **Soussara® Store** | Moroccan Luxury Botanical Skincare E-Commerce, bilingual (FR/AR RTL), dynamic cart & COD checkout | `JavaScript` `Bilingual RTL` `LocalStorage` | [Live Site ↗](https://soussara-botanicals.vercel.app/) |
+| **KALISÉA® Dental Atelier** | Serene Boutique Dental Studio with interactive 3-step smart booking & double-booking prevention | `HTML5` `CSS3` `Vanilla JS` `Booking UI` | [Live Site ↗](https://kalisea.vercel.app/) |
+| **KAPTIA® Billing Studio** | Smart Moroccan invoice & quote generator (ICE, VAT, automated numbers-to-words & AI writer) | `JavaScript` `html2pdf.js` `Chart.js` | [Live Site ↗](https://kaptia-billing-studio.vercel.app/) |
+| **KENZDRIVE® Mobility** | Executive Car Rental Portal with automatic daily-rate discount engine & interactive Leaflet Morocco map | `Vanilla JS` `Leaflet Map` `GSAP` | [Live Site ↗](https://mizan-bi-analytics.vercel.app/) |
 | **MIZAN BI® Analytics** | SME Business Intelligence & Revenue Dashboard with real Excel import/export (`.xlsx` SheetJS) | `JavaScript` `Chart.js` `SheetJS` | [Live Site ↗](#) |
 
 ---
